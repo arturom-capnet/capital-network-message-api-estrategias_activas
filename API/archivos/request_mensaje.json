@@ -1,0 +1,61 @@
+{
+    "origen":"RI",
+    "pais":"MX",
+    "prefijo_telefonico": "52",
+    "phone":"525582387270",
+    "body": "Este es un mensaje de Prueba desde DRF"
+}
+
+
+{
+    "origen":"tablero",
+    "pais": "MX",
+    "prefijo_telefonico": "52",
+    "phone":"525510523141",
+    "body": "*_ENCABEZADO DEL MENSAJE_*\n Cuerpo del Mensaje \n Mensaje generado automáticamente a través de la API de Capital Network con formato. Podrá usar esta funcionalidad para el envío de notificaciones y campañas de contacto proactivo. 🇲🇽 🚗"
+}
+//repuve placas
+
+{
+
+    "placas":"MUD1982"
+}
+
+//repuve vin
+
+{
+    "vin":"098765456787655r"
+}
+
+URL localhost:5000/refacciones/
+type : POST
+data=
+
+{
+
+    "tipo": "R",
+    "uuid": "MXBO6876638A",
+    "cantidad": 10,
+}
+
+{
+    "uuid"  :"MXBO6876638A",
+    "descripcion" : "TUERCA DERECHA SOPORTE",
+    "existencia" :"true",
+    "localizacion" : "P",
+    "costo" : "1073.87",
+    "cantidad" :"10",
+    "mo" : 10,
+    "costo_mo" :"25",
+    "total" : "250",
+}
+
+{
+    "uuid"  :"MXBO6876638A",
+    "descripcion" : "TUERCA DERECHA SOPORTE",
+    "existencia" :"true",
+    "localizacion" : "P",
+    "costo" : "1073.87",
+    "cantidad" :"10",
+ 
+}

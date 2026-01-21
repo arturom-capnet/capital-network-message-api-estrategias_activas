@@ -1,0 +1,30 @@
+asgiref
+astroid
+beautifulsoup4
+certifi
+chardet
+Django ==3.2 
+django-cors-headers
+mssql-django
+djangorestframework
+idna
+isort
+lazy-object-proxy
+mccabe
+numpy
+pylint
+pyodbc
+pytz
+requests
+six
+soupsieve
+sqlparse
+toml
+urllib3
+wrapt
+daphne
+drf-yasg
+
+# Tareas programadas
+django-q
+redis
